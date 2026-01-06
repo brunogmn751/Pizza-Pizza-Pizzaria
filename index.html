@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="./images/icon.png" />
+    <link rel="preload" href="./style.css" as="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Pizza&Pizza Pizzaria</title>
+  </head>
+  <body id="body">
+    <header>
+      <img
+        class="header__logo"
+        src="./images/logo.png"
+        alt="Logotipo da Pizza & Pizza Pizzaria"
+      />
+      <nav>
+        <a class="nav__link" href="#body">Home</a>
+        <a class="nav__link" href="#sobre">Sobre</a>
+        <a class="nav__link" href="#menu">Menu</a>
+        <a class="nav__link" href="#combos">Promoções</a>
+        <a class="nav__link" href="#reviews">Avaliações</a>
+      </nav>
+      <div class="header__div">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          fill="currentColor"
+          class="size-6 header__svg"
+        >
+          <path
+            fill-rule="evenodd"
+            d="M7.5 6a4.5 4.5 0 1 1 9 0 4.5 4.5 0 0 1-9 0ZM3.751 20.105a8.25 8.25 0 0 1 16.498 0 .75.75 0 0 1-.437.695A18.683 18.683 0 0 1 12 22.5c-2.786 0-5.433-.608-7.812-1.7a.75.75 0 0 1-.437-.695Z"
+            clip-rule="evenodd"
+          />
+        </svg>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          fill="currentColor"
+          class="size-6 header__svg"
+        >
+          <path
+            fill-rule="evenodd"
+            d="M10.5 3.75a6.75 6.75 0 1 0 0 13.5 6.75 6.75 0 0 0 0-13.5ZM2.25 10.5a8.25 8.25 0 1 1 14.59 5.28l4.69 4.69a.75.75 0 1 1-1.06 1.06l-4.69-4.69A8.25 8.25 0 0 1 2.25 10.5Z"
+            clip-rule="evenodd"
+          />
+        </svg>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          fill="currentColor"
+          class="size-6 header__svg"
+        >
+          <path
+            d="M2.25 2.25a.75.75 0 0 0 0 1.5h1.386c.17 0 .318.114.362.278l2.558 9.592a3.752 3.752 0 0 0-2.806 3.63c0 .414.336.75.75.75h15.75a.75.75 0 0 0 0-1.5H5.378A2.25 2.25 0 0 1 7.5 15h11.218a.75.75 0 0 0 .674-.421 60.358 60.358 0 0 0 2.96-7.228.75.75 0 0 0-.525-.965A60.864 60.864 0 0 0 5.68 4.509l-.232-.867A1.875 1.875 0 0 0 3.636 2.25H2.25ZM3.75 20.25a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0ZM16.5 20.25a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Z"
+          />
+        </svg>
+      </div>
+    </header>
+    <main>
+      <section id="bem-vindo" class="bem-vindo">
+        <div class="bem-vindo__div">
+          <h1 class="bem-vindo__titulo">Bem vindo à Pizza&Pizza Pizzaria!</h1>
+          <p class="bem-vindo__texto">
+            De Pizzas à Pizzas nós preparamos todos os pratos redondos,
+            italianos e cheios de queijo que você poderia imaginar. Com os
+            ingredientes mais característicos de uma legítima Pizza, criamos uma
+            experiência usual dividida em 8 pedaços.<br />(Como uma pizza)
+          </p>
+          <button class="bem-vindo__botao">Faça Seu Pedido!</button>
+        </div>
+      </section>
+      <section id="sobre" class="sobre-nos">
+        <h2 class="sobre-nos__titulo">
+          Sobre <span class="sobre-nos__titulo--vermelho">Nós</span>
+        </h2>
+        <div class="sobre-nos__div">
+          <div class="sobre-nos__img"></div>
+          <div class="sobre-nos__unico-div">
+            <h2 class="sobre-nos__div-titulo">
+              O que faz a Pizza&Pizza uma Pizzaria
+              <span class="sobre-nos__div-titulo--vermelho">única?</span>
+            </h2>
+            <p class="sobre-nos__texto">
+              Nossas Pizzas são excepcionalmente redondas e não temos medo
+              nenhum de usar ingredientes extremamente usuais tais como nossos
+              característicos molho de tomate e queijo. Nossas Pizzas são
+              assadas num forno à lenha, que não só assa a massa em segundos,
+              como aquece e derrete o recheio.
+            </p>
+            <p class="sobre-nos__texto">
+              Aqui na Pizza&Piza nós queremos que você receba a Pizza mais
+              normal que você já comeu na vida. O prato que você já conhece e
+              ama, e nada a mais que isso. Pizza&Pizza Pizzaria, vendemos pizza
+              e nada além de pizza.
+            </p>
+            <button class="sobre-nos__botao">Saiba Mais</button>
+          </div>
+        </div>
+      </section>
+      <section id="menu" class="menu">
+        <h2 class="menu__titulo">
+          Nosso <span class="menu__titulo--vermelho">Menu</span>
+        </h2>
+        <div class="menu__grid">
+          <div class="grid__item">
+            <img
+              class="grid__img"
+              src="./images/sabor-3.webp"
+              alt="Foto da Pizza"
+              loading="lazy"
+            />
+            <h3 class="grid-subtitulo">Pizza de Pizza</h3>
+            <div class="grid__precos">
+              <p class="grid__preco-atual">R$50.00</p>
+              <p class="grid__preco-cortado">49.99</p>
+            </div>
+            <button class="grid__botao">Adicionar Ao Carrinho</button>
+          </div>
+          <div class="grid__item">
+            <img
+              class="grid__img"
+              src="./images/sabor-1.webp"
+              alt="Foto da Pizza"
+              loading="lazy"
+            />
+            <h3 class="grid-subtitulo">Pizza Vegana<br />(Tem Coisa Verde)</h3>
+            <div class="grid__precos">
+              <p class="grid__preco-atual">R$50.00</p>
+              <p class="grid__preco-cortado">49.99</p>
+            </div>
+            <button class="grid__botao">Adicionar Ao Carrinho</button>
+          </div>
+          <div class="grid__item">
+            <img
+              class="grid__img"
+              src="./images/sabor-2.webp"
+              alt="Foto da Pizza"
+              loading="lazy"
+            />
+            <h3 class="grid-subtitulo">
+              Pizza 7 Pedaços<br />(Alimente o Chef)
+            </h3>
+            <div class="grid__precos">
+              <p class="grid__preco-atual">R$50.00</p>
+              <p class="grid__preco-cortado">49.99</p>
+            </div>
+            <button class="grid__botao">Adicionar Ao Carrinho</button>
+          </div>
+        </div>
+      </section>
+      <section id="combos" class="combos">
+        <h2 class="combos__titulo">
+          Combos e <span class="combos__titulo--vermelho">Promoções</span>
+        </h2>
+        <div class="combos__grid">
+          <div class="combos__item">
+            <img
+              class="combos__img"
+              src="./images/sabor-3.webp"
+              alt="imagem ilustrativa do combo"
+              loading="lazy"
+            />
+            <h3 class="combos__subtitulo">Pizza</h3>
+            <div class="combos__precos">
+              <p class="combos__preco-atual">R$50.00</p>
+              <p class="combos__preco-cortado">49.99</p>
+            </div>
+            <button class="combos__botao">Adicionar Ao Carrinho</button>
+          </div>
+
+          <div class="combos__item">
+            <img
+              class="combos__img"
+              src="./images/combo-2.webp"
+              alt="imagem ilustrativa do combo"
+              loading="lazy"
+            />
+            <h3 class="combos__subtitulo">Pizza & Pizza</h3>
+            <div class="combos__precos">
+              <p class="combos__preco-atual">R$100.00</p>
+              <p class="combos__preco-cortado">99.99</p>
+            </div>
+            <button class="combos__botao">Adicionar Ao Carrinho</button>
+          </div>
+
+          <div class="combos__item">
+            <img
+              class="combos__img"
+              src="./images/combo-3.webp"
+              alt="imagem ilustrativa do combo"
+              loading="lazy"
+            />
+            <h3 class="combos__subtitulo">Pizza & Pizza & Pizza</h3>
+            <div class="combos__precos">
+              <p class="combos__preco-atual">R$150.00</p>
+              <p class="combos__preco-cortado">149.99</p>
+            </div>
+            <button class="combos__botao">Adicionar Ao Carrinho</button>
+          </div>
+        </div>
+      </section>
+      <section id="reviews" class="oque-dizem">
+        <h2 class="oque-dizem__titulo">
+          Oque Nossos Clientes
+          <span class="oque-dizem__titulo--vermelho">Dizem</span>
+        </h2>
+        <div class="oque-dizem__grid">
+          <div class="oque-dizem__item">
+            <p class="oque-dizem__texto">
+              Pizzaria é irada. Todo mundo sabe que pizza é o melhor prato do
+              mundo, não existe nada melhor que pizza. E não é só porque eu sou
+              o dono.
+            </p>
+            <img
+              class="oque-dizem__perfil"
+              src="./images/steve-pizza.webp"
+              alt="foto de perfil do cliente"
+              loading="lazy"
+            />
+            <h3 class="oque-dizem__nome">Steve Pizza</h3>
+            <div class="oque-dizem__nota">
+              <img
+                class="oque-dizem__estrela"
+                src="./images/star-icon.png"
+                loading="lazy"
+              />
+              <img
+                class="oque-dizem__estrela"
+                src="./images/star-icon.png"
+                loading="lazy"
+              />
+              <img
+                class="oque-dizem__estrela"
+                src="./images/star-icon.png"
+                loading="lazy"
+              />
+              <img
+                class="oque-dizem__estrela"
+                src="./images/star-icon.png"
+                loading="lazy"
+              />
+              <img
+                class="oque-dizem__estrela"
+                src="./images/half-star-icon.png"
+                loading="lazy"
+              />
+            </div>
+          </div>
+          <div class="oque-dizem__item">
+            <p class="oque-dizem__texto">
+              Pizza boa. As pessoas tem que entender que o melhor sabor é o 7
+              pedaços. Todo mundo devia pediar a pizza de 7 pedaços. Por favor,
+              eu preciso dis-
+            </p>
+            <img
+              class="oque-dizem__perfil"
+              src="./images/cliente-chef.webp"
+              alt="foto de perfil do cliente"
+              loading="lazy"
+            />
+            <h3 class="oque-dizem__nome">Chef da Pizza & Pizza</h3>
+            <div class="oque-dizem__nota">
+              <img
+                class="oque-dizem__estrela"
+                src="./images/star-icon.png"
+                loading="lazy"
+              />
+              <img
+                class="oque-dizem__estrela"
+                src="./images/star-icon.png"
+                loading="lazy"
+              />
+              <img
+                class="oque-dizem__estrela"
+                src="./images/star-icon.png"
+                loading="lazy"
+              />
+              <img
+                class="oque-dizem__estrela"
+                src="./images/star-icon.png"
+                loading="lazy"
+              />
+              <img
+                class="oque-dizem__estrela"
+                src="./images/star-icon.png"
+                loading="lazy"
+              />
+            </div>
+          </div>
+          <div class="oque-dizem__item">
+            <p class="oque-dizem__texto">
+              Chicken Jockeyyyy<br /><br />Eu... Sou o Steeeeve
+            </p>
+            <img
+              class="oque-dizem__perfil"
+              src="./images/jack-black.webp"
+              alt="foto de perfil do cliente"
+              loading="lazy"
+            />
+            <h3 class="oque-dizem__nome">Jack Black (Steve)</h3>
+            <div class="oque-dizem__nota">
+              <img
+                class="oque-dizem__estrela"
+                src="./images/star-icon.png"
+                loading="lazy"
+              />
+              <img
+                class="oque-dizem__estrela"
+                src="./images/star-icon.png"
+                loading="lazy"
+              />
+              <img
+                class="oque-dizem__estrela"
+                src="./images/star-icon.png"
+                loading="lazy"
+              />
+              <img
+                class="oque-dizem__estrela"
+                src="./images/star-icon.png"
+                loading="lazy"
+              />
+              <img
+                class="oque-dizem__estrela"
+                src="./images/half-star-icon.png"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="footer__grid">
+        <div class="footer__item">
+          <h3 class="footer__subtitulo">
+            Pizza&<span class="footer__subtitulo--vermelho">Pizza</span>
+          </h3>
+          <a class="footer__link" href="#">Sobre nós</a>
+          <a class="footer__link" href="#">Cardápio</a>
+          <a class="footer__link" href="#">Política de Devolução</a>
+          <a class="footer__link" href="#">Termos de Entrega</a>
+        </div>
+        <div class="footer__item">
+          <h3 class="footer__subtitulo">
+            Links <span class="footer__subtitulo--vermelho">Úteis</span>
+          </h3>
+          <a class="footer__link" href="#">O que é uma Pizza?</a>
+          <a class="footer__link" href="#">Porque não vendemos bebida?</a>
+          <a class="footer__link" href="#">Confira Outras Pizzarias</a>
+        </div>
+        <div class="footer__item">
+          <h3 class="footer__subtitulo">
+            Siga a <span class="footer__subtitulo--vermelho">Pizza</span>
+          </h3>
+          <div class="footer__redes">
+            <a class="footer__rede-link"
+              ><img
+                class="footer__icone"
+                src="./images/instagram.webp"
+                alt="logo do Instagram"
+                loading="lazy"
+            /></a>
+            <a class="footer__rede-link"
+              ><img
+                class="footer__icone"
+                src="./images/facebook.webp"
+                alt="logo do Linkedin"
+                loading="lazy"
+            /></a>
+            <a class="footer__rede-link"
+              ><img
+                class="footer__icone"
+                src="./images/linkedin.webp"
+                alt="logo do Facebook"
+                loading="lazy"
+            /></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__copyright">
+        <p class="copyright__texto">
+          © 2025 Pizza&Pizza Pizzaria. Todos os direitos reservados.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
